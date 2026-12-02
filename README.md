@@ -1,9 +1,4 @@
  
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.png">
-  <img alt="Alejandra Bustos Juárez" src="art/header-light.png" width="100%">
-</picture>
-
 <h1 align="center">¡Hola! Soy Alejandra 👋</h1>
 
 <h3 align="center">
